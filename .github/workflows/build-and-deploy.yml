@@ -3,8 +3,8 @@ name: build-and-deploy
 on:
   push:
     branches: [main]
-  # dependency-updates.yml starts it after merging a Dependabot PR: a merge
-  # made with GITHUB_TOKEN does not trigger the push event.
+  # deps-land.yml starts it after fast-forwarding main: a push made with
+  # GITHUB_TOKEN does not trigger the push event.
   workflow_dispatch:
 
 concurrency:
