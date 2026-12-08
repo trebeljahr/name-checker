@@ -12,3 +12,4 @@ onlyBuiltDependencies:
 overrides:
   postcss: ^8.5.23
   'esbuild@<0.24.3': ^0.28.0
+  'vite@>=8.0.0 <8.3.3': 8.3.3
